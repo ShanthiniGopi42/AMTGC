@@ -76,7 +76,6 @@ The included testbenches are starter self-checking/directed benches. They do not
 5. reset during active operation and rapid emergency assertion/deassertion;
 6. randomized or constrained-random traffic and pedestrian stimuli.
 
-Do not mark these cases PASS until they have been run and their actual ModelSim transcript and waveforms have been saved in `sim/`.
 
 ## 7. Required additional documents
 See `docs/assumptions.md`, `docs/bug_log.md`, and `docs/self_attestation_checklist.md`.
